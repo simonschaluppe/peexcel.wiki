@@ -1,3 +1,5 @@
+Bitte alle Themen, die das Development betreffen (GIT, work prio etc) hier zusammenfassen. 
+
 # Commiting and pushing work
 Every Commit of the PE-Excel (or any binary file for that matter) SAVES a COPY of the Excel. Thats 20-40 MB per commit. Think "The Prestige".
 
