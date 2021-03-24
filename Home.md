@@ -1,5 +1,5 @@
 # Deutsch
-### Startpunkt: Olusenergie-Quartier Simulation mit Excel
+### Startpunkt: Plusenergie-Quartier Simulation mit Excel
 Das PE-Excel wurde von der Forschungsgruppe [Nachhaltige Gebäude und Städte](https://res.technikum-wien.at/sbc/) an der Fachhochschule Technikum Wien entwickelt. Das ursprüngliche Ziel war es, eine effiziente und dennoch flexible Plattform für die Simulation von PEQs mit einer stündlichen Energiebilanzauflösung zu schaffen. Es kombiniert drei verschiedene Modelle und Simulationen zu einem umfassenden Bewertungsrahmen für die Leistung von PEQs. Die drei Hauptteile, die in diesem Rahmenwerk integriert sind, sind
 * Stündliche PV-Simulationsergebnisse 
 * LCA-Ergebnisse in bis zu 5 Varianten (manuell importiert vom eco2soft LCA-Rechner)  
