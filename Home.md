@@ -9,6 +9,7 @@ Das PE-Excel wurde von der Forschungsgruppe [Nachhaltige Gebäude und Städte](h
 
 ## Was sind die Vorteile?
 Ausgehend von diesem wenig bekannten "Plusenergieexcel". Hat es einige große Vorzüge neben einigen sehr schmerzhaften Fehlern:
+
 **Das Gute:**
 * Dynamisch: Es hat eine stündliche Auflösung: Energiebilanz, Lastprofile, PV-Erzeugung, alles war für alle 8760 h des Jahres bekannt war konnte mit einem vernünftigen Algorithmus verwendet werden, der versuchte, den Eigenverbrauch, CO2-Emissionen usw. zu optimieren
 * Voreinstellungen: Es sind bereits alle Voreinstellungen vorhanden: Steckdosen verschiedener Nutzungen (Wohnen, Büro, etc.), Wirkungsgrade der Umwandlungssysteme
