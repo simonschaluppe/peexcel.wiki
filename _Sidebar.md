@@ -13,7 +13,7 @@
   1.11 [Energiesumme](https://github.com/simonschaluppe/peexcel/wiki/Energiesumme)<br>
   1.12 [Ergebnisse](https://github.com/simonschaluppe/peexcel/wiki/Ergebnisse)<br>
   1.13 [log](https://github.com/simonschaluppe/peexcel/wiki/log)<br>
-2. [Erste Schritte | First Steps](https://github.com/simonschaluppe/peexcel/wiki/Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)<br>
+2. [Erste Schritte in GitHUB | First Steps in GitHUB](https://github.com/simonschaluppe/peexcel/wiki/Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)<br>
 3. [Entwickler Handbuch | Developer Handling](https://github.com/simonschaluppe/peexcel/wiki/Entwickler-Handbuch-%7C-Developer-Handling)<br>
 4. [Issue Erstellen | Open an Issue](https://github.com/simonschaluppe/peexcel/wiki/Issue-Erstellen-%7C-Open-an-Issue)<br>
 5. [pyPED](https://github.com/simonschaluppe/peexcel/wiki/pyPED)<br>
