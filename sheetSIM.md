@@ -1,4 +1,8 @@
 # Deutsch
+## Legende
+Im Blatt SIM sind ebenfalls zwischenergebnisse zu allen Werten und Zeitschritten Angegeben. Um diese übersichtlicher zu gestalten, wurde eine Farbcodierung gewählt:
+
+## Eingaben
 Das Blatt SIM verwertet die Dateneingabe aus dem Blatt **"Input"** hierbei sind lediglich die Dateneingaben welche aus dem Blatt **"Input"** verwiesen werden einzugeben-<br><br>
 Die U-Werte der Bauteile können in den Zellen M7 bis AD16 eingetragen werden. Hierbei stellen die Spalten die diversen Bauteile dar und die Zeilen die einzelnen Varianten. Die Varianten können anschließend im **"Dashboard"** umgeschalten werden.
 ![](https://user-images.githubusercontent.com/80957185/112317019-f1dcae80-8cab-11eb-9daf-1f37c3e21cde.png)
