@@ -13,7 +13,6 @@ Die Mobilität kann in den Zellen DF7 bis DS10 eingetragen werden wobei hier wie
 <br>
 Zuletzt muss in Zelle FW6 das CO2-Profil gewählt werden über welches gerechnet wird. Dieses wird im Blatt **"CO2,PE"** definiert.
 <br>
-In den Zellen KH56 ff. können Außentemperaturen der Klimadaten eingefügt und berücksichtigt werden. Hierbei folgt eine Erweiterung um auch Kaltwassertemperaturen und weitere Standortgebundene Werte einzubauen.
 <br><br>
 # English
 ## Legend
@@ -29,5 +28,4 @@ The mobility can be entered in the cells DF7 to DS10 whereby here again the colu
 <br>
 Finally in cell FW6 the CO2 profile must be selected over which is calculated. This is defined in the sheet **"CO2,PE "**.
 <br>
-In the cells KH56 and onwards outdoor temperatures of the climate data can be inserted and considered. Here an extension is to be done, in which cold water temperatures and further location-bound values can be inserted.
 <br><br>
