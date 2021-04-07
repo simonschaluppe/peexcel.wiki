@@ -11,14 +11,6 @@
 * Gibt es eine Pull-Sperre, damit gleichzeitiges Bearbeiten verhindert werden kann? - Keine Pull Sperre Arbeiten über Teams Klären
 
 # Für Doku offen
-- corrMobilität
-- sheetMobilität
-- sheetECars
-- sheetPV&Wind
-- sheetSolare_Gewinne
-- sheetEnergiesumme
-- sheetErgebnisse
-- sheetlog
 - corrWind Peak Shaving
 - corrSpeicher
 - corrPV
