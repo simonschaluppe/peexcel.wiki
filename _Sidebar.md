@@ -15,12 +15,13 @@
   1.13 [log](https://github.com/simonschaluppe/peexcel/wiki/sheetlog)<br>
 2. [Erste Schritte in GitHUB | First Steps in GitHUB](https://github.com/simonschaluppe/peexcel/wiki/0Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)<br>
 3. [Entwickler Handbuch | Developer Handling](https://github.com/simonschaluppe/peexcel/wiki/0Entwickler-Handbuch-%7C-Developer-Handling)<br>
-  3.1 [Wind Peak Shaving](https://github.com/simonschaluppe/peexcel/wiki/corrWind-Peak-Shaving)<br>
-  3.2 [Mobilität](https://github.com/simonschaluppe/peexcel/wiki/corrMobilit%C3%A4t)<br>
-  3.3 [Speicher](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
-  3.4 [Photovoltaik](https://github.com/simonschaluppe/peexcel/wiki/corrPV)<br>
-  3.5 [Wärmebilanzen](https://github.com/simonschaluppe/peexcel/wiki/corrW%C3%A4rmebilanzen)<br>
-4. [Issue Erstellen | Open an Issue](https://github.com/simonschaluppe/peexcel/wiki/0Issue-Erstellen-%7C-Open-an-Issue)<br>
-5. [pyPED](https://github.com/simonschaluppe/peexcel/wiki/0pyPED)<br>
-6. [Verbesserungen | Improvements](https://github.com/simonschaluppe/peexcel/wiki/0Verbesserungen-%7C-Improvements)<br>
-7. [Offene Fragen | Open Questions](https://github.com/simonschaluppe/peexcel/wiki/0Offene-Fragen-%7C-Open-Questions)<br>
+4. [Simulation | Simulation](https://github.com/simonschaluppe/peexcel/wiki/0Simulation-%7C-Simulation) 
+  4.1 [Wind Peak Shaving](https://github.com/simonschaluppe/peexcel/wiki/corrWind-Peak-Shaving)<br>
+  4.2 [Mobilität](https://github.com/simonschaluppe/peexcel/wiki/corrMobilit%C3%A4t)<br>
+  4.3 [Speicher](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
+  4.4 [Photovoltaik](https://github.com/simonschaluppe/peexcel/wiki/corrPV)<br>
+  4.5 [Wärmebilanzen](https://github.com/simonschaluppe/peexcel/wiki/corrW%C3%A4rmebilanzen)<br>
+5. [Issue Erstellen | Open an Issue](https://github.com/simonschaluppe/peexcel/wiki/0Issue-Erstellen-%7C-Open-an-Issue)<br>
+6. [pyPED](https://github.com/simonschaluppe/peexcel/wiki/0pyPED)<br>
+7. [Verbesserungen | Improvements](https://github.com/simonschaluppe/peexcel/wiki/0Verbesserungen-%7C-Improvements)<br>
+8. [Offene Fragen | Open Questions](https://github.com/simonschaluppe/peexcel/wiki/0Offene-Fragen-%7C-Open-Questions)<br>
