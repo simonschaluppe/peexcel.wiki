@@ -22,4 +22,4 @@
 - corrWind Peak Shaving
 - corrSpeicher
 - corrPV
-- Thomas Version übernhemen
+- corrZustände
