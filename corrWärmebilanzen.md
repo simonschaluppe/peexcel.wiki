@@ -1,0 +1,1 @@
+Es entstehen kleine Ungenauigkeit, wenn man Bilanzen mit SIMberechnung vergleicht, da bei Wechsel über Solltemperatur eine Ungenauigkeit entsteht, da QT und QV über 1h summiert werden, der Mindestheizwärmebedarf aber exakt mit der Solltemperatur ausgerechnet wird
