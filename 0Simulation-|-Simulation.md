@@ -10,7 +10,11 @@ Zuletzt können diese Einstellungen auch im Blatt ["Varianten"](https://github.c
 Diese Simulation der Varianten wird anschließend im ["log"](https://github.com/simonschaluppe/peexcel/wiki/sheetlog)-Blatt aufgezeichnet um für Zukünftige Nutzer zu Dokumentieren.<br>
 
 Für eine Detailliertere beschreibung der Zusammenhänge und Verknüpfungen zwischen den Blättern wird in die Zugehörigen Wiki-Einträge verwiesen<br>
-<br>
+  4.1 [Wind Peak Shaving](https://github.com/simonschaluppe/peexcel/wiki/corrWind-Peak-Shaving)<br>
+  4.2 [Mobilität](https://github.com/simonschaluppe/peexcel/wiki/corrMobilit%C3%A4t)<br>
+  4.3 [Speicher](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
+  4.4 [Photovoltaik](https://github.com/simonschaluppe/peexcel/wiki/corrPV)<br>
+  4.5 [Wärmebilanzen](https://github.com/simonschaluppe/peexcel/wiki/corrW%C3%A4rmebilanzen)<br><br>
 
 # English
 In order to get an overview of the simulation architecture it was presented in the form of a flowchart.<br>
@@ -24,4 +28,8 @@ Finally, these settings can also be saved in the sheet ["Variants"](https://gith
 This simulation of the variants is then recorded in the ["log"](https://github.com/simonschaluppe/peexcel/wiki/sheetlog) sheet to document for future users.<br>
 
 For a more detailed description of the relationships and links between the sheets, please refer to the related wiki entries<br>.
-<br>
+  4.1 [Wind Peak Shaving](https://github.com/simonschaluppe/peexcel/wiki/corrWind-Peak-Shaving)<br>
+  4.2 [Mobility](https://github.com/simonschaluppe/peexcel/wiki/corrMobilit%C3%A4t)<br>
+  4.3 [Storage](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
+  4.4 [Photovoltaik](https://github.com/simonschaluppe/peexcel/wiki/corrPV)<br>
+  4.5 [Heat Balances](https://github.com/simonschaluppe/peexcel/wiki/corrW%C3%A4rmebilanzen)<br><br>
