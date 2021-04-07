@@ -27,7 +27,7 @@ In the ["Dashboard"](https://github.com/simonschaluppe/peexcel/wiki/sheetDashboa
 Finally, these settings can also be saved in the sheet ["Variants"](https://github.com/simonschaluppe/peexcel/wiki/sheetVarianten) to be able to quickly change and simulate them. To do this, only the desired value must be adjusted and the correct setting in the dashboard and the simulation can be run for multiple variants. <br>
 This simulation of the variants is then recorded in the ["log"](https://github.com/simonschaluppe/peexcel/wiki/sheetlog) sheet to document for future users.<br>
 
-For a more detailed description of the relationships and links between the sheets, please refer to the related wiki entries<br>.
+For a more detailed description of the relationships and links between the sheets, please refer to the related wiki entries<br>
   4.1 [Wind Peak Shaving](https://github.com/simonschaluppe/peexcel/wiki/corrWind-Peak-Shaving)<br>
   4.2 [Mobility](https://github.com/simonschaluppe/peexcel/wiki/corrMobilit%C3%A4t)<br>
   4.3 [Storage](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
