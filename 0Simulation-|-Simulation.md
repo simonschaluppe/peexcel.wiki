@@ -1,6 +1,6 @@
 # Deutsch
 Um einen Überblick über die Simulationsarchitektur zu erhalten wurde diese in Form eines Ablaufdiagrammes dargestellt.<br>
-![](https://user-images.githubusercontent.com/80957185/113846294-9ffd5380-9796-11eb-806a-c690572eddb8.png)<br>
+![](https://user-images.githubusercontent.com/80957185/113854431-29b11f00-979f-11eb-810b-47d659553aa9.png)<br>
 Hierbei wird standardgemäß die Simulation über eine direkte Eingabe ins ["Input"](https://github.com/simonschaluppe/peexcel/wiki/sheetInput)-Blatt oder über den Import eines PHPP-Files in das ["PHPP-Import"](https://github.com/simonschaluppe/peexcel/wiki/sheetPHPP-Input)-Sheet gestartet. <br>
 Diese Eingaben werden anschließend im ["SIM"](https://github.com/simonschaluppe/peexcel/wiki/sheetSIM)-Blatt übernommen und mit den CO2-Konversionsfaktoren aus dem Blatt ["CO2,PE"](https://github.com/simonschaluppe/peexcel/wiki/sheetCO2,PE) Ergänzt. <br>
 Die Simulation wird zusätzlich mit den aus dem Blatt ["Energiesumme"](https://github.com/simonschaluppe/peexcel/wiki/sheetEnergiesumme) hinterlegten Nutzerprofilen ergänzt um die verschiedenen Gebäudetypen abzudecken.<br>
@@ -11,7 +11,7 @@ Diese Simulation der Varianten wird anschließend im ["log"](https://github.com/
 
 # English
 In order to get an overview of the simulation architecture it was presented in the form of a flowchart.<br>
-![](https://user-images.githubusercontent.com/80957185/113846294-9ffd5380-9796-11eb-806a-c690572eddb8.png)<br>
+![](https://user-images.githubusercontent.com/80957185/113854431-29b11f00-979f-11eb-810b-47d659553aa9.png)<br>
 Here, by default, the simulation is started via a direct input into the ["Input"](https://github.com/simonschaluppe/peexcel/wiki/sheetInput) sheet or via the import of a PHPP file into the ["PHPP Import"](https://github.com/simonschaluppe/peexcel/wiki/sheetPHPP-Input) sheet. <br>
 These inputs are then transferred to the ["SIM"](https://github.com/simonschaluppe/peexcel/wiki/sheetSIM) sheet and supplemented with the CO2 conversion factors from the ["CO2,PE"](https://github.com/simonschaluppe/peexcel/wiki/sheetCO2,PE) sheet. <br>
 The simulation is additionally supplemented with the user profiles deposited from the ["Energy sum"](https://github.com/simonschaluppe/peexcel/wiki/sheetEnergiesumme) sheet to cover the different building types.<br>
