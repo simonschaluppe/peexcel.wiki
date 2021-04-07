@@ -18,6 +18,7 @@
   3.1 [Wind Peak Shaving](https://github.com/simonschaluppe/peexcel/wiki/corrWind-Peak-Shaving)<br>
   3.2 [Mobilität](https://github.com/simonschaluppe/peexcel/wiki/corrMobilit%C3%A4t)<br>
   3.3 [Speicher](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
+  3.4 [Photovoltaik](https://github.com/simonschaluppe/peexcel/wiki/corrPV)<br>
 4. [Issue Erstellen | Open an Issue](https://github.com/simonschaluppe/peexcel/wiki/0Issue-Erstellen-%7C-Open-an-Issue)<br>
 5. [pyPED](https://github.com/simonschaluppe/peexcel/wiki/0pyPED)<br>
 6. [Verbesserungen | Improvements](https://github.com/simonschaluppe/peexcel/wiki/0Verbesserungen-%7C-Improvements)<br>
