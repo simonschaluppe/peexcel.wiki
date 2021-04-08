@@ -8,16 +8,16 @@ Das PE-Excel wurde von der Forschungsgruppe [Nachhaltige Gebäude und Städte](h
 ![grafik](https://user-images.githubusercontent.com/80957185/112003855-9088d400-8b21-11eb-91b0-c3f231016cc3.png)
 
 ## Was sind die Vorteile?
-Ausgehend von diesem wenig bekannten "Plusenergieexcel". Hat es einige große Vorzüge neben einigen sehr schmerzhaften Fehlern:
+Ausgehend von diesem wenig bekannten "Plusenergieexcel" hat es einige große Vorzüge neben einigen sehr schmerzhaften Fehlern:
 
 **Das Gute:**
-* Dynamisch: Es hat eine stündliche Auflösung: Energiebilanz, Lastprofile, PV-Erzeugung, alles war für alle 8760 h des Jahres bekannt war konnte mit einem vernünftigen Algorithmus verwendet werden, der versuchte, den Eigenverbrauch, CO2-Emissionen usw. zu optimieren
-* Defaults: Es sind bereits alle Defaults vorhanden: Lastprofile verschiedener Nutzungen (Wohnen, Büro, etc.), Wirkungsgrade der Umwandlungssysteme
-* Einfach zu bedienen: Es ist ein fahrfertiges Auto: Alle Komponenten sind bereits ineinander verzahnt, man muss nur noch ein paar Grundflächen angeben und erhält sofort Ergebnisse
+* Dynamisch: stündliche Auflösung - Energiebilanz, Lastprofile, PV-Erzeugung; alles war für alle 8760 h des Jahres bekannt ist wird mit einem vernünftigen Algorithmus verwendet, der versucht, den Eigenverbrauch, CO2-Emissionen usw. zu optimieren
+* Defaults: Es sind bereits alle Defaults vorhanden - Lastprofile verschiedener Nutzungen (Wohnen, Büro, etc.), Wirkungsgrade der Umwandlungssysteme
+* Einfach zu bedienen: Es ist ein fahrfertiges Auto - alle Komponenten sind bereits ineinander verzahnt, es müssen nur noch grundlegende projektspezifische Werte (z.B. Grundflächen) angeben werden und erhält sofort Ergebnisse
 * Nachvollziehbar: Es ist ... relativ ... klar, wie die Simulation abläuft: jeder Zeitschritt eine Zeile, jede Berechnung eine Spalte
 * Varianten: Simulationen mit händisch eingegebenen Daten können als Varianten abgelegt werden und zu einem späteren Zeitpunkt erneut simuliert werden. In den Varianten werden sowohl Inputdaten als auch Ergebnisse abgelegt.
 * Es ist ein One-Stop-Shop: Man hat alle notwendigen Eingabedaten, Simulationslogik, Ergebnisse und Visualisierungen übersichtlich in einer Datei
-* leicht anpassbar und erweiterbar: Einfach ein paar Formeln draufklatschen
+* Leicht anpassbar und erweiterbar: Umgang mit Excel ist weit verbreitet und Plusenergieexcel kann so leicht angepasst und erweitert werden
 	
 **Schwächen und Probleme:**
 * Keine Eingabeprüfung: Es gibt im Grunde keine Möglichkeit, die Eingaben auf Fehler zu prüfen oder zu validieren, außer dass man jede einzelne Zelle überprüft, "nachschaut" und "plausibilisiert"
@@ -44,13 +44,13 @@ The PE-Excel has been developed by the research group [sustainable buildings and
 ## What are the Benefits?
 Starting from this infamous "Plusenergieexcel". It has some great merits alongside some very painful flaws:
 **The Good:**
-* Dynamic: It has hourly resolution: Energy balance, load profiles, PV generation, everything was known for each 8760 h of the year and could be used with a sensible algorithm trying to optimize for own consumption, CO2 emission, etc
-* Defaults: It has all defaults already set up: Plugloads of different usages (residential, office, etc), efficiencies of conversion systems
-* Easy to use: It is a car ready to drive: all components already interlocked, just give us some floor areas and we have results immediately
-* Comprehensible: It is … relatively .. clear how the simulation is carried out: each timestep one row, each calculation one column
+* Dynamic: hourly resolution - Energy balance, load profiles, PV generation; everything which is known for each 8760 h of the year and can be used with a sensible algorithm trying to optimize for own consumption, CO2 emission, etc.
+* Defaults: It has all defaults already set up - Plugloads of different usages (residential, office, etc), efficiencies of conversion systems
+* Easy to use: It is a car ready to drive - all components already interlocked, all you have to do is enter basic project-specific values (e.g. floor space) and you will get results immediately
+* Comprehensible: It is … relatively .. clear how the simulation is carried out - each timestep one row, each calculation one column
 * Variants: Simulations with manually entered data can be stored as variants and simulated again at a later point in time. Both input data and results are stored in the variants.
 * It is a One-Stop-Shop: you have all your neccessary input data, simulation logic, results and visualisations neatly organized in one file
-* easily customizeable and extendable: Just slap some formulas on
+* Easily customizeable and extendable: Working with Excel is widespread and Plusenergieexcel can thus be easily adapted and expanded
 	
 **The Bad:**
 * No Input-check: There is basically no way to check for errors or validate the inputs except checking every single cell, "glancing" and "plausibility"
