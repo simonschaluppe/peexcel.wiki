@@ -25,6 +25,7 @@ In der **"Ökobilanz und thermische Qualität"** werden die jeweiligen U-Werte d
 ![](https://user-images.githubusercontent.com/80957185/112314265-1daa6500-8ca9-11eb-875b-4f2f66c30f3d.png)
 <br>
 In den Abschnitten **"Bauphysik", "Haustechnik" und "Demand Side Management"** können die Quartiersdaten zur Energieeffizient sowie der Energieversorgung eingetragen werden. Hierzu kann der PHPP Import, eine Direkteingabe oder der Defaultwert verwendet werden.
+Bei Windkraft Peakshaving wird hier auf ein spezielles Modell referenziert. Dieses besagt, dass wenn die Erzeugung im Windpark zu einem Zeitpunkt einen gewissen Prozentsatz der installierten Leistung (hier "Freigabe Wind" mit 40%) überschreitet, diese Energie als Peakshaving gilt und im Quartier verwendet werden kann. Hintergrund ist die Risikovermeidung seitens des Windparkbetreibers zu Zeiten mit negativen Energiepreisen in das Netz einspeisen oder generell abregeln zu müssen. Da die Erzeugung eines Windparks zu windstarken Zeiten grundsätzlich den Bedarf weit überschreitet und auch den Netzanschluss des Quartiers überlasten könnte, ist hier eine maximale Ladeleistung zu vergeben, um die Windnutzung zu begrenzen. 
 ![](https://user-images.githubusercontent.com/80957185/112314720-a1fce800-8ca9-11eb-99fd-264a2b24a344.png)
 <br>
 Unter **"Mobilität"** kann die Nutzung von Fahrzeugen sowie der Anteil von E-Cars variiert werden. Durch klicken auf den Button "Gehe zur Eingabebereich der Mobilität" wird auf das Blatt **"SIM"** verwiesen in welchem die einzlenen Mobilitätsdaten eingegeben werden können.
