@@ -18,21 +18,12 @@ Ausgehend von diesem wenig bekannten "Plusenergieexcel". Hat es einige große Vo
 * Es ist ein One-Stop-Shop: Man hat alle notwendigen Eingabedaten, Simulationslogik, Ergebnisse und Visualisierungen übersichtlich in einer Datei
 * leicht anpassbar und erweiterbar: Einfach ein paar Formeln draufklatschen
 	
-**Das Schlechte:**
+**Schwächen und Probleme:**
 * Keine Versionskontrolle: Jede Simulationseingabe und -ausgabe war eine einzige Datei. Neue Variante bedeutet -> neue Datei. Sobald Sie getrennte Dateien haben, haben Sie keine Möglichkeit zu wissen, welche Eingaben gleich sind und welche sich unterscheiden (außer durch Dateinamenprosa und Speicher, die beide nicht sehr gut kommunizierbar sind). An diesem Punkt müssen Sie darauf vertrauen, dass Sie (und Ihre Mitarbeiter) ab diesem Punkt keine Fehler mehr machen, oder Sie riskieren, eine Menge Arbeit zu verlieren
 * Keine Eingabeprüfung: Es gibt im Grunde keine Möglichkeit, die Eingaben auf Fehler zu prüfen oder zu validieren, außer dass man jede einzelne Zelle überprüft, "nachschaut" und "plausibilisiert"
+* Unhandlich: Die Datei ist über 30 MB groß. Das ist nicht verschickbar.
+* Unstabil: Die Berechnung dauert sehr lange und ist instabil. Viele Laptops kommen mit den Anforderungen, all diese Daten im Speicher zu halten, nicht zurecht und stürzen ab... und lassen den Benutzer oft auch nicht richtig speichern. D
 	
-**Das Hässliche:**
-* Unhandlich: Die Datei ist über 35 MB groß. Das ist nicht verschickbar. Das wird sehr schnell langweilig.
-* Unstabil: Die Berechnung dauert sehr lange und ist instabil. Viele Laptops kommen mit den Anforderungen, all diese Daten im Speicher zu halten, nicht zurecht und stürzen ab... und lassen den Benutzer oft auch nicht richtig speichern. Dann viel Spaß beim Wiederherstellen Ihrer Arbeit und beim Überprüfen aller Änderungen, die Sie zuvor vorgenommen haben. Welche haben es geschafft und welche nicht. Können Sie sich an alle erinnern? 
-* Nicht aktualisierbar: Das Ändern der Berechnung bedeutet das Ändern der gesamten Datei. Da Eingaben nicht ohne weiteres zwischen Dateien übertragbar sind, bedeutet dies, dass Sie nicht gegen andere Projekte prüfen können. Ich wiederhole: Sie können ältere Projekteingabedaten nicht mit neueren Dateien verwenden.
-	
-Die Hauptschmerzpunkte sind hier also:
-1. Unhandliche Dateigröße, Abstürze.
-2. Keine flexible Möglichkeit, Berechnung / Simulation / Algorithmus zu ändern
-3. Keine einfache Möglichkeit zur Berechnung und Speicherung von Variationen
-4. Aktualisierbarkeit
-
 ## Arbeiten im PEExcel
 
 * Entwickler und neu bei GitHub? 				[Erste Schritte in GIT - Nur Entwickler | Getting started with GIT - Developer Only](https://github.com/simonschaluppe/peexcel/wiki/2.-Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)
