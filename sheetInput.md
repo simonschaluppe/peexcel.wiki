@@ -1,5 +1,5 @@
 # Deutsch
-In diesem Blatt werden die wesentlichen Inputs für die Simulation eines Plusenergiequartiers vorgenommen. In der Nachfolgenden Tabelle kann die Farbcodierung der Zellen entnommen werden: <br>
+In diesem Blatt werden die wesentlichen projektspezifischen Inputs für die Simulation eines Plusenergiequartiers vorgenommen. Der nachfolgenden Tabelle kann die Farbcodierung der Zellen entnommen werden: <br>
 ![](https://user-images.githubusercontent.com/80957185/112313056-bdff8a00-8ca7-11eb-9373-617424568051.png)
 <br>
 Es besteht die Möglichkeit Datein aus PHPP zu importieren und zu übernehmen. Hierzu wird automatisch der zugehörige Wert aus dem Blatt **"PHPP Input"** übernommen. Sollen die Wert des PHPP übernommen werden, muss im Bereich **"PHPP Import"** ab Zeile 74 der Schieber auf "immer zuerst Direkteingabe, dann erst PHPP Import, sonst Defaultwerte" gesetzt werden.
