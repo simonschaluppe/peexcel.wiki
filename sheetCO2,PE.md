@@ -1,5 +1,5 @@
 # Deutsch
-Im Blatt "CO2, PE" werden ab Zelle I37 ff. die Konversionsfaktoren zur Primärenergie und dem CO2-Ausstoß also Monatswerte angegeben. Hierbei ist es möglich diese Monatswerte wie beispielsweise auch die Bauteile des PEQ zu variieren. Hierzu muss lediglich in Zelle FW3 im Blatt "SIM" die Tabelle gewählt werden, in welcher die gewünschten Konversionsfaktoren stehen. der Wert "3" steht beispielsweise für die 3. Tabelle von links.
+Im Blatt "CO2, PE" werden ab Zelle I37 ff. die Konversionsfaktoren zur Primärenergie und dem CO2-Ausstoß also Monatswerte angegeben. Hierbei ist es möglich diese Monatswerte wie beispielsweise auch die Bauteile des PEQ zu variieren. Bei den Switches am Dashboard kann das CO2-Profil gewählt werden
 ![](https://user-images.githubusercontent.com/80957185/112984932-d0723b80-915f-11eb-9790-8c3355537cd1.png)
 Typische Konversationsfaktoren können über die [IEA](https://www.iea.org/data-and-statistics/charts/average-co2-emissions-intensity-of-hourly-electricity-supply-in-the-european-union-2018-and-2040-by-scenario-and-average-electricity-demand-in-2018) oder die [electricitymap](https://www.electricitymap.org/map) abgerufen werden.
 <br>
