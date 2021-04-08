@@ -4,7 +4,7 @@
 * Einfach die Datei vom [Repository](https://github.com/simonschaluppe/peexcel/tree/master/peexcel) downloaden und losstarten
 
 ## Wie wird es Verwendet?
-![](https://user-images.githubusercontent.com/80957185/112306849-8d682200-8ca0-11eb-871a-4c50b1dd96b9.png)
+![image](https://user-images.githubusercontent.com/80960290/114035594-88e66080-987f-11eb-90a5-d214004bd5c2.png)
 * Die in **ROT** markieren Blätter stellen die grundsätzlich wichtigsten Blätter - hier werden Inputs benötigt oder Ergebnisse abgelesen
 * In **ORANGE** markierten Blättern befinden sich bereichsspezifische Daten, welche (neben den manuellen Inputdaten in rot) die Simulation speisen. Hier können Lastprofile oder Dokumente wie z.B. PHPP-Blätter importiert werden
 * Im **GRÜN** markierten Blatt läuft die eigentliche Simulation ab. Es wird von Daten aus orangenen oder roten Tabellenblättern bespeist und rechnet in stündlichen Schritten zu Ergebnissen.
