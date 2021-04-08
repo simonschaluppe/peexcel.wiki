@@ -5,10 +5,9 @@
 
 ## Wie wird es Verwendet?
 ![](https://user-images.githubusercontent.com/80957185/112306849-8d682200-8ca0-11eb-871a-4c50b1dd96b9.png)
-* In -**ROT**- markieren Blättern ist ein Benutzer-Input erforderlich
-* In -**ORANGE**- markierten Blättern können Lastprofile oder Dokumente wie z.B. PHPP-Blätter importiert werden
-* In -**GRÜN**- markierten Blättern sind keine Inputs erforderlich. Diese Blätter dienen zum Ablesen von Ergebnissen
-* In -**GRAU**- markierten Blättern sind keine Inputs erforderlich. Diese Blätter dienen zur Berechnung oder Speicherung von Zwischenergebnissen
+* Die in **ROT** markieren Blätter stellen die grundsätzlich wichtigsten Blätter - hier werden Inputs benötigt oder Ergebnisse abgelesen
+* In **ORANGE** markierten Blättern befinden sich bereichsspezifische Daten, welche (neben den manuellen Inputdaten in rot) die Simulation speisen. Hier können Lastprofile oder Dokumente wie z.B. PHPP-Blätter importiert werden
+* Im **GRÜN** markierten Blatt läuft die eigentliche Simulation ab. Es wird von Daten aus orangenen oder roten Tabellenblättern bespeist und rechnet in stündlichen Schritten zu Ergebnissen.
 <br><br>
 **Eine detaillierte Beschreibung der einzelnen Zellen kann in der Internen Dokumentation der Datei Entnommen werden. Diese Dokumentation dient dem Ersten Eiblick in das PEExcel** <br><br>
 
