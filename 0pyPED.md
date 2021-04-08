@@ -2,7 +2,6 @@
 ## Konzept für die Umstellung von Excel auf Python
 
 pyped steht für **python positive energy district** und ist für folgende Aufgaben konzipiert
-folgende Aufgaben:
 1. (quasi-)dynamische PEQ-Simulationsverfahren verpacken
     * PE-Excel
         * xls-Variablen auf Python-Datastrukturen abbilden
