@@ -15,14 +15,14 @@ Ausgehend von diesem wenig bekannten "Plusenergieexcel". Hat es einige große Vo
 * Defaults: Es sind bereits alle Defaults vorhanden: Lastprofile verschiedener Nutzungen (Wohnen, Büro, etc.), Wirkungsgrade der Umwandlungssysteme
 * Einfach zu bedienen: Es ist ein fahrfertiges Auto: Alle Komponenten sind bereits ineinander verzahnt, man muss nur noch ein paar Grundflächen angeben und erhält sofort Ergebnisse
 * Nachvollziehbar: Es ist ... relativ ... klar, wie die Simulation abläuft: jeder Zeitschritt eine Zeile, jede Berechnung eine Spalte
+* Varianten: Simulationen mit händisch eingegebenen Daten können als Varianten abgelegt werden und zu einem späteren Zeitpunkt erneut simuliert werden. In den Varianten werden sowohl Inputdaten als auch Ergebnisse abgelegt.
 * Es ist ein One-Stop-Shop: Man hat alle notwendigen Eingabedaten, Simulationslogik, Ergebnisse und Visualisierungen übersichtlich in einer Datei
 * leicht anpassbar und erweiterbar: Einfach ein paar Formeln draufklatschen
 	
 **Schwächen und Probleme:**
-* Keine Versionskontrolle: Jede Simulationseingabe und -ausgabe war eine einzige Datei. Neue Variante bedeutet -> neue Datei. Sobald Sie getrennte Dateien haben, haben Sie keine Möglichkeit zu wissen, welche Eingaben gleich sind und welche sich unterscheiden (außer durch Dateinamenprosa und Speicher, die beide nicht sehr gut kommunizierbar sind). An diesem Punkt müssen Sie darauf vertrauen, dass Sie (und Ihre Mitarbeiter) ab diesem Punkt keine Fehler mehr machen, oder Sie riskieren, eine Menge Arbeit zu verlieren
 * Keine Eingabeprüfung: Es gibt im Grunde keine Möglichkeit, die Eingaben auf Fehler zu prüfen oder zu validieren, außer dass man jede einzelne Zelle überprüft, "nachschaut" und "plausibilisiert"
 * Unhandlich: Die Datei ist über 30 MB groß. Das ist nicht verschickbar.
-* Unstabil: Die Berechnung dauert sehr lange und ist instabil. Viele Laptops kommen mit den Anforderungen, all diese Daten im Speicher zu halten, nicht zurecht und stürzen ab... und lassen den Benutzer oft auch nicht richtig speichern. D
+* Unstabil: Die Berechnung dauert sehr lange und ist instabil. Viele Laptops kommen mit den Anforderungen, all diese Daten im Speicher zu halten, nicht zurecht und stürzen ab... und lassen den Benutzer oft auch nicht richtig speichern.
 	
 ## Arbeiten im PEExcel
 
@@ -44,15 +44,15 @@ The PE-Excel has been developed by the research group [sustainable buildings and
 ## What are the Benefits?
 Starting from this infamous "Plusenergieexcel". It has some great merits alongside some very painful flaws:
 **The Good:**
-* Dynamic: It had hourly resolution: Energy balance, load profiles, PV generation, everything was known for each 8760 h of the year and could be used with a sensible algorithm trying to optimize for own consumption, CO2 emission, etc
-* Defaults: It had all defaults already set up: Plugloads of different usages (residential, office, etc), efficiencies of conversion systems
-* Easy to use: It was a car ready to drive: all components already interlocked, just give us some floor areas and we have results immediately
-* Comprehensible: It was … relatively .. clear how the simulation was carried out: each timestep one row, each calculation one column
-* It was a One-Stop-Shop: you had all your neccessary input data, simulation logic, results and visualisations neatly organized in one file
+* Dynamic: It has hourly resolution: Energy balance, load profiles, PV generation, everything was known for each 8760 h of the year and could be used with a sensible algorithm trying to optimize for own consumption, CO2 emission, etc
+* Defaults: It has all defaults already set up: Plugloads of different usages (residential, office, etc), efficiencies of conversion systems
+* Easy to use: It is a car ready to drive: all components already interlocked, just give us some floor areas and we have results immediately
+* Comprehensible: It is … relatively .. clear how the simulation is carried out: each timestep one row, each calculation one column
+* Variants: Simulations with manually entered data can be stored as variants and simulated again at a later point in time. Both input data and results are stored in the variants.
+* It is a One-Stop-Shop: you have all your neccessary input data, simulation logic, results and visualisations neatly organized in one file
 * easily customizeable and extendable: Just slap some formulas on
 	
 **The Bad:**
-* No Version Control: each Simulation input and output was one single file. New variant means -> new file. Once you have separated files, you have no way of knowing which inputs are the same and which differ (except by filename prose and memory, which are both not very well communicatable). At this point you have to trust that you (and your collaborators) dont do any mistakes from this point onwards anymore or risk binning alot of work
 * No Input-check: There is basically no way to check for errors or validate the inputs except checking every single cell, "glancing" and "plausibility"
 	
 **The Ugly:**
