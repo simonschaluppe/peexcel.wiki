@@ -1,7 +1,7 @@
 # Deutsch
 ## Erste Schritte
-* Es ist keine Installation erforderlich da das Programm in Microsoft Excel erstellt wurde und als .xls File geöffnet werden kann
-* Einfach die Datei vom [Repository](https://github.com/simonschaluppe/peexcel/tree/master/peexcel) Downloaden und Sie sind Fertig zur bearbeitung
+* Es ist keine Installation erforderlich, da das Programm in Microsoft Excel erstellt wurde und als .xls File geöffnet werden kann
+* Einfach die Datei vom [Repository](https://github.com/simonschaluppe/peexcel/tree/master/peexcel) downloaden und losstarten
 
 ## Wie wird es Verwendet?
 ![](https://user-images.githubusercontent.com/80957185/112306849-8d682200-8ca0-11eb-871a-4c50b1dd96b9.png)
