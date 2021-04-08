@@ -17,7 +17,7 @@
 2. [Erste Schritte in GitHUB | First Steps in GitHUB](https://github.com/simonschaluppe/peexcel/wiki/0Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)<br>
 3. [Entwickler Handbuch | Developer Handling](https://github.com/simonschaluppe/peexcel/wiki/0Entwickler-Handbuch-%7C-Developer-Handling)<br>
 4. [Simulation | Simulation](https://github.com/simonschaluppe/peexcel/wiki/0Simulation-%7C-Simulation) <br>
-  4.1 [Zustände](https://github.com/simonschaluppe/peexcel/wiki/corrZust%C3%A4nde)<br>
+  4.1 [Simulationsreihenfolge](https://github.com/simonschaluppe/peexcel/wiki/corrZust%C3%A4nde)<br>
   4.2 [Wind Peak Shaving](https://github.com/simonschaluppe/peexcel/wiki/corrWind-Peak-Shaving)<br>
   4.3 [Mobilität](https://github.com/simonschaluppe/peexcel/wiki/corrMobilit%C3%A4t)<br>
   4.4 [Speicher](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
