@@ -11,8 +11,9 @@
   1.9 [PV&Wind](https://github.com/simonschaluppe/peexcel/wiki/sheetPV&Wind)<br>
   1.10 [Solare_Gewinne](https://github.com/simonschaluppe/peexcel/wiki/sheetSolare_Gewinne) <br>
   1.11 [Energiesumme](https://github.com/simonschaluppe/peexcel/wiki/sheetEnergiesumme)<br>
-  1.12 [SIM](https://github.com/simonschaluppe/peexcel/wiki/sheetSIM)<br>
-  1.13 [log](https://github.com/simonschaluppe/peexcel/wiki/sheetlog)<br>
+  1.12 [Bauteilkatalog](https://github.com/simonschaluppe/peexcel/wiki/sheetBauteilkatalog)<br>
+  1.13 [SIM](https://github.com/simonschaluppe/peexcel/wiki/sheetSIM)<br>
+  1.14 [log](https://github.com/simonschaluppe/peexcel/wiki/sheetlog)<br>
 
 2. [Erste Schritte in GitHUB | First Steps in GitHUB](https://github.com/simonschaluppe/peexcel/wiki/0Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)<br>
 3. [Entwickler Handbuch | Developer Handling](https://github.com/simonschaluppe/peexcel/wiki/0Entwickler-Handbuch-%7C-Developer-Handling)<br>
