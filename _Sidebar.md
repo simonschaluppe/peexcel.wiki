@@ -5,15 +5,17 @@
   1.3 [Ergebnisse](https://github.com/simonschaluppe/peexcel/wiki/sheetErgebnisse)<br>
   1.4 [Varianten](https://github.com/simonschaluppe/peexcel/wiki/sheetVarianten)<br>
   1.5 [PHPP Input](https://github.com/simonschaluppe/peexcel/wiki/sheetPHPP-Input)<br>
-  1.6 [Mobilität](https://github.com/simonschaluppe/peexcel/wiki/sheetMobilit%C3%A4t)<br>
-  1.7 [ECars](https://github.com/simonschaluppe/peexcel/wiki/sheetECars)<br>
-  1.8 [CO2,PE](https://github.com/simonschaluppe/peexcel/wiki/sheetCO2,PE)<br>
-  1.9 [PV&Wind](https://github.com/simonschaluppe/peexcel/wiki/sheetPV&Wind)<br>
-  1.10 [Solare_Gewinne](https://github.com/simonschaluppe/peexcel/wiki/sheetSolare_Gewinne) <br>
-  1.11 [Energiesumme](https://github.com/simonschaluppe/peexcel/wiki/sheetEnergiesumme)<br>
-  1.12 [Bauteilkatalog](https://github.com/simonschaluppe/peexcel/wiki/sheetBauteilkatalog)<br>
-  1.13 [SIM](https://github.com/simonschaluppe/peexcel/wiki/sheetSIM)<br>
-  1.14 [log](https://github.com/simonschaluppe/peexcel/wiki/sheetlog)<br>
+  1.6 [EAW-Input](https://github.com/simonschaluppe/peexcel/wiki/sheetEAW-Input)<br>
+  1.7 [Mobilität](https://github.com/simonschaluppe/peexcel/wiki/sheetMobilit%C3%A4t)<br>
+  1.8 [ECars](https://github.com/simonschaluppe/peexcel/wiki/sheetECars)<br>
+  1.9 [CO2,PE](https://github.com/simonschaluppe/peexcel/wiki/sheetCO2,PE)<br>
+  1.10 [PV&Wind](https://github.com/simonschaluppe/peexcel/wiki/sheetPV&Wind)<br>
+  1.11 [Solare&Wetterdaten](https://github.com/simonschaluppe/peexcel/wiki/sheetSolare_Gewinne) <br>
+  1.12 [Energiesumme](https://github.com/simonschaluppe/peexcel/wiki/sheetEnergiesumme)<br>
+  1.13 [Bauteilkatalog](https://github.com/simonschaluppe/peexcel/wiki/sheetBauteilkatalog)<br>
+  1.14 [SIM](https://github.com/simonschaluppe/peexcel/wiki/sheetSIM)<br>
+  1.15 [log](https://github.com/simonschaluppe/peexcel/wiki/sheetlog)<br>
+
 
 2. [Erste Schritte in GitHUB | First Steps in GitHUB](https://github.com/simonschaluppe/peexcel/wiki/0Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)<br>
 3. [Entwickler Handbuch | Developer Handling](https://github.com/simonschaluppe/peexcel/wiki/0Entwickler-Handbuch-%7C-Developer-Handling)<br>
