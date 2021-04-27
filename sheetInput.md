@@ -15,8 +15,8 @@ Um zu entscheiden, welche dieser Möglichkeiten in welcher Reihenfolge herangezo
 
 ![](https://user-images.githubusercontent.com/80957185/112313580-4ed66580-8ca8-11eb-9560-7c4a9ed61ca7.png)
 <br>
-Unter **"Projekt"** kann eine Allgemeine Beschreibung des Projektes eingefügt werden
-![](https://user-images.githubusercontent.com/80957185/112313731-76c5c900-8ca8-11eb-8695-ad77a444744e.png)
+Unter **"Projekt"** kann eine Allgemeine Beschreibung des Projektes eingefügt werden. Zusätzlich können die zu verwendenden Klimadaten gewählt werden. Durch klicken auf den Button "zu den Klimadaten" wird auf das Blatt [Klimadaten](https://github.com/simonschaluppe/peexcel/wiki/sheetWetterdaten_Meteonorm) verwiesen.
+![](https://user-images.githubusercontent.com/80957185/116231555-51b9ef80-a759-11eb-8bd7-9a509aa9b26f.png)
 <br>
 Unter **"Bezugsgrößen"** werden die Quartierdaten eingegeben. Diese dienen zum Vergleich und Errechnen von spezifischen Kennwerden. Zu beachten ist Hierbei, dass die Außenwand OHNE Fensterflächen eingegeben werden muss, da diese einen anderen U-Wert aufweist.
 ![](https://user-images.githubusercontent.com/80957185/112313998-cb694400-8ca8-11eb-8663-a5f117cd0897.png)
