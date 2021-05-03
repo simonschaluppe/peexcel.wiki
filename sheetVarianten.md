@@ -11,10 +11,11 @@ Zusätzlich besteht die Möglichkeit mehrere bereits abgelegte Varianten erneut 
 
 Prinzipiell ist hier zu beachten, dass sich die Ergebnisse dadurch noch nicht aktualisieren. Es ist aber auch keine Umschaltung am Dashboard notwendig. Sondern ist hier in den Zellen A6 und A7 der Zeilenbereich mit den zu simulierenden Varianten auszuwählen und dann der Button "Berechnen von Zeile bis Zeile" zu drücken.
 
-![](https://user-images.githubusercontent.com/80957185/112317823-b5f61900-8cac-11eb-8573-16bc9809447e.png)
+![](https://user-images.githubusercontent.com/80957185/116845590-82c97280-abe6-11eb-830c-b6b0bc043594.png)
 <br><br>
+
 
 # English
 The Variants sheet is used to quickly switch between different variants. A variant can be saved by clicking on the "Transfer configuration from Sim!6 here" button. Afterwards, the "Calculate from line to line" button can be used to select the variants that are to be calculated and simulated. This serves the fast overview of the results of various variants.
-![](https://user-images.githubusercontent.com/80957185/112317823-b5f61900-8cac-11eb-8573-16bc9809447e.png)
+![](https://user-images.githubusercontent.com/80957185/116845590-82c97280-abe6-11eb-830c-b6b0bc043594.png)
 <br><br>
