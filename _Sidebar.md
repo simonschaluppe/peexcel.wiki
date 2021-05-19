@@ -16,6 +16,7 @@
   1.14 [SIM](https://github.com/simonschaluppe/peexcel/wiki/sheetSIM)<br>
   1.15 [log](https://github.com/simonschaluppe/peexcel/wiki/sheetlog)<br>
   1.16 [Wetterdaten](https://github.com/simonschaluppe/peexcel/wiki/sheetWetterdaten_Meteonorm)<br>
+  1.17 [Cluster](https://github.com/simonschaluppe/peexcel/wiki/sheetCluster)<br>
 2. [Erste Schritte in GitHUB | First Steps in GitHUB](https://github.com/simonschaluppe/peexcel/wiki/0Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)<br>
 3. [Entwickler Handbuch | Developer Handling](https://github.com/simonschaluppe/peexcel/wiki/0Entwickler-Handbuch-%7C-Developer-Handling)<br>
 4. [Simulation | Simulation](https://github.com/simonschaluppe/peexcel/wiki/0Simulation-%7C-Simulation) <br>
