@@ -1,9 +1,15 @@
-# kakakakaka*sk*dkasd
-## kleine
-### ganz kleine
+In diesem Kapitel werden die Bedienung und Funktion des Variantentools bzw. der einzelnen Cluster zur Variantenerstellung erklärt.
 
+# Variantentool
 
-test test <br> <br>
+Folgende Tabellenblätter werden hierfür benötigt:
 
-test test test
-![](https://user-images.githubusercontent.com/80957185/112299984-a66cd500-8c98-11eb-94c0-1a966010b3bd.png)
+* ClusterÜbersicht
+* ClusterHilfe
+* Varianten
+
+BILD
+
+## ClusterÜbersicht
+
+# Berechnung ausgewählter Varianten
