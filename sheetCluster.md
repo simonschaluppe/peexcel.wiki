@@ -1,6 +1,7 @@
 In diesem Kapitel werden die Bedienung und Funktion des Variantentools bzw. der einzelnen Cluster zur Variantenerstellung erklärt.
 
-# Variantentool
+# Deutsch
+## Variantentool
 
 Folgende Tabellenblätter werden hierfür benötigt:
 
@@ -10,6 +11,8 @@ Folgende Tabellenblätter werden hierfür benötigt:
 
 BILD
 
-## ClusterÜbersicht
+### ClusterÜbersicht
 
-# Berechnung ausgewählter Varianten
+## Berechnung ausgewählter Varianten
+
+# English
