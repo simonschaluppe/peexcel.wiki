@@ -31,10 +31,10 @@ Ganz links in Cluster 1 befinden sich die Parameterwerte bzw. Basiswerte für in
 
 Beim Set Switch ist die Eingabe etwas anders. Hier können einige Parameter nur die Werte TRUE und FALSE annehmen. Die Variation dieser ist dadurch auf 2 Variationen pro Parameter begrenzt und wird über die roten Felder mit einem "x" gesteuert.
 
-BILD sw
+![sw](https://user-images.githubusercontent.com/66670686/120550056-abff3d80-c3f4-11eb-9d78-6fb3cd36fa68.png)
 
 Unter jedem Cluster befindet sich so eine Box:
-BILD
+![Box Anzahl](https://user-images.githubusercontent.com/66670686/120550064-ad306a80-c3f4-11eb-8db2-022cd4d2971d.png)
 
 Hier wird angezeigt, wie viele Varianten durch die vorgenommene Einstellung entstehen würden. Bzw. wird ersichtlich, bei welchen Sets die Einstellung für einzeln vorgenommen wurde. FALSE = Parameter nicht einzeln, wobei bei Set Heizen/Kühlen einzeln variiert wird.
 
