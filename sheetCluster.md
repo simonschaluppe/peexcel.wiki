@@ -9,7 +9,7 @@ Folgende Tabellenblätter werden hierfür benötigt:
 * ClusterHilfe
 * Varianten
 
-BILD
+![sheetnames](https://user-images.githubusercontent.com/66670686/120550029-a144a880-c3f4-11eb-855c-f65b7d928d18.PNG)
 
 ### ClusterÜbersicht
 _Erklärung zu Sets, Eingabe und Anzahl der Varianten_
