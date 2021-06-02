@@ -57,12 +57,12 @@ Dieses Blatt dient nur als Übertrag des Index und für die Berechnung der Varia
 In diesen Blatt werden alle möglichen Varianten bzw. Parameterzusammenstellungen gesammelt und benannt.
 ![varianten1](https://user-images.githubusercontent.com/66670686/120550092-b588a580-c3f4-11eb-88c5-a8a40d06b010.png)
 
-Der blaue Bereich ist dazu da, um die hier definierten Zeilen zu simulieren. Dazu gibt man an von welcher und bis zu welcher Zeile simuliert werden soll. Nach dem Betätigen des Buttons _Berechnen von Zeile bis Zeile_ werden die jeweiligen Varianten simuliert und die Ergebnisse rechts ab Spalte GW abgespeichert.
-![ergebniss](https://user-images.githubusercontent.com/66670686/120550088-b3bee200-c3f4-11eb-85aa-c29e2ee7b762.png)
-
 Der rote Bereich definiert einige Varianten, welche hier gespeichert werden können. Diese müssen jedoch händisch von den Clusterberechnungen hochkopiert werden oder eingetragen werden. Auch die Benennung findet händisch statt.
 
 Der violette Bereich definiert 20 Basisvarianten, welche selbst definiert werden können. hier findet dieselbe Vorgangsweise statt wie zuvor für den roten Bereich beschrieben.
+
+Der blaue Bereich ist dazu da, um die hier definierten Zeilen zu simulieren. Dazu gibt man an von welcher und bis zu welcher Zeile simuliert werden soll. Nach dem Betätigen des Buttons _Berechnen von Zeile bis Zeile_ werden die jeweiligen Varianten simuliert und die Ergebnisse rechts ab Spalte GW abgespeichert.
+![ergebniss](https://user-images.githubusercontent.com/66670686/120550088-b3bee200-c3f4-11eb-85aa-c29e2ee7b762.png)
 
 AB Zeile 45 werden Varianten aus den zuvor vorgenommenen Parametervariationen erstellt. Es kann hierzu der Button _Berechnen_ in jedem Cluster verwendet werden oder der Button _Alle Cluster Berechnen_ über den Basiswerten oder im Blatt Varianten verwendet werden, um alle Cluster auf einmal zu berechnen. Sollte ein Cluster leer sein oder keine Änderung vorgenommen worden sein, wird lediglich eine Zeile mit dem Titel "Cluster X ist leer" erstellt und zum nächsten Cluster übergegangen.
 
