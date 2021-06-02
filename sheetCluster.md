@@ -42,10 +42,10 @@ _Erklärung zu Buttons und deren Funktionen_
 
 Folgende Funktionen und Buttons sind für alle 7 Cluster vollkommen gleich:
 
-BILD
+![clusterbuttons](https://user-images.githubusercontent.com/66670686/120550070-ae619780-c3f4-11eb-8b97-7d5ec057ee37.png)
 
 Bei Basis sind folgende Buttons integriert:
-BILD
+![basisbuttons](https://user-images.githubusercontent.com/66670686/120550072-af92c480-c3f4-11eb-8f45-600a96643d00.png)
 * Schrittgröße festlegen: Man kommt zum richtigen Feld im Excel um die Liste der Schrittgröße zu erweitern bzw. zu bearbeiten
 * Alle Cluster Berechnen: Diesen Button gibt es ebenso im Blatt Varianten, damit werden alle Cluster berechnet. Dazu später mehr.
 * Basiswerte aus Input: Überträgt die Basiswerte aus Basis in alle Cluster (Vorsicht, wenn man hier schon eine Änderung vorgenommen hat oder eine neue Basis zugeordnet hat)
@@ -55,10 +55,10 @@ Dieses Blatt dient nur als Übertrag des Index und für die Berechnung der Varia
 
 ### Varianten
 In diesen Blatt werden alle möglichen Varianten bzw. Parameterzusammenstellungen gesammelt und benannt.
-BILD
+![varianten1](https://user-images.githubusercontent.com/66670686/120550092-b588a580-c3f4-11eb-88c5-a8a40d06b010.png)
 
 Der blaue Bereich ist dazu da, um die hier definierten Zeilen zu simulieren. Dazu gibt man an von welcher und bis zu welcher Zeile simuliert werden soll. Nach dem Betätigen des Buttons _Berechnen von Zeile bis Zeile_ werden die jeweiligen Varianten simuliert und die Ergebnisse rechts ab Spalte GW abgespeichert.
-BILD
+![ergebniss](https://user-images.githubusercontent.com/66670686/120550088-b3bee200-c3f4-11eb-85aa-c29e2ee7b762.png)
 
 Der rote Bereich definiert einige Varianten, welche hier gespeichert werden können. Diese müssen jedoch händisch von den Clusterberechnungen hochkopiert werden oder eingetragen werden. Auch die Benennung findet händisch statt.
 
@@ -66,7 +66,7 @@ Der violette Bereich definiert 20 Basisvarianten, welche selbst definiert werden
 
 AB Zeile 45 werden Varianten aus den zuvor vorgenommenen Parametervariationen erstellt. Es kann hierzu der Button _Berechnen_ in jedem Cluster verwendet werden oder der Button _Alle Cluster Berechnen_ über den Basiswerten oder im Blatt Varianten verwendet werden, um alle Cluster auf einmal zu berechnen. Sollte ein Cluster leer sein oder keine Änderung vorgenommen worden sein, wird lediglich eine Zeile mit dem Titel "Cluster X ist leer" erstellt und zum nächsten Cluster übergegangen.
 
-BILD
+![varianten](https://user-images.githubusercontent.com/66670686/120550075-b0c3f180-c3f4-11eb-93af-7f6125d440c7.png)
 
 ! WICHTIG ! Wenn der Button _Alle Cluster Berechnen_ aktiviert wird, werden alle vorherigen Varianten ab Zeile 45 gelöscht. Hier wird das Makro _clear_variantensheet_ aktiviert. Dies kann in VBA einfach deaktiviert werden. 
 Das Variantensheet ab Zeile 45 kann auch händisch mit dem Button _Clear_ gesäubert werden.
