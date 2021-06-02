@@ -50,7 +50,7 @@ BILD
 * Alle Cluster Berechnen: Diesen Button gibt es ebenso im Blatt Varianten, damit werden alle Cluster berechnet. Dazu später mehr.
 * Basiswerte aus Input: Überträgt die Basiswerte aus Basis in alle Cluster (Vorsicht, wenn man hier schon eine Änderung vorgenommen hat oder eine neue Basis zugeordnet hat)
 
-###ClusterHilfe
+### ClusterHilfe
 Dieses Blatt dient nur als Übertrag des Index und für die Berechnung der Varianten. Hier muss und darf nicht geändert werden.
 
 ###Varianten
