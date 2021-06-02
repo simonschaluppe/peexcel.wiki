@@ -15,10 +15,10 @@ Folgende Tabellenblätter werden hierfür benötigt:
 _Erklärung zu Sets, Eingabe und Anzahl der Varianten_
 
 Im Blatt ClusterÜbersicht befindet sich rechts der Teil Basis. Links davon sind aufzählend aufgereiht die einzelnen Cluster 1-7 abgebildet.
-BILD (ClusterÜbersicht1)
+![Clusterübersicht1](https://user-images.githubusercontent.com/66670686/120550049-a86bb680-c3f4-11eb-95a0-f9e50d6fa013.png)
 
 In folgendem Bild wird Basis und Cluster 1 und alle zugehörigen Funktionen näher erklärt:
-BILD
+![Clusterübersicht](https://user-images.githubusercontent.com/66670686/120550055-aace1080-c3f4-11eb-8077-f6850bdabac4.png)
 
 Basis zeigt die Namen der Sets und die dazugehörenden Parameter inklusive Parameterwert. Hier werden die Werte aus Input zugeordnet. Die einzelnen Sets sind zusammengehörige Parameter, welche farblich gekennzeichnet sind (grün).
 
