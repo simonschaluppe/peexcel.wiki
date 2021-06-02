@@ -28,6 +28,15 @@ In Cluster 1 gibt es drei Bereiche:
 
 Ganz links in Cluster 1 befinden sich die Parameterwerte bzw. Basiswerte für in dem Fall Cluster 1. Rechts davon befindet sich das Eingabefeld, in welchem die einzelnen Parameter nach Belieben variiert werden können. Hier kann mit _Von_ und _Bis_ inklusive _Step_ angenommen werden, wie viele Variationen ein Parameter annehmen soll. Die Einstellungen am Anfang jedes Sets definieren, ob das jeweilige Set einzelnen oder gesamt als Set variiert werden soll. Einzeln bedeutet, dass die Parameter innerhalb des Sets auch miteinander variiert werden. Dadurch steigt die Anzahl der Varianten schnell stark an.
 
+Beim Set Switch ist die Eingabe etwas anders. Hier können einige Parameter nur die Werte TRUE und FALSE annehmen. Die Variation dieser ist dadurch auf 2 Variationen pro Parameter begrenzt und wird über die roten Felder mit einem "x" gesteuert.
+
+BILD sw
+
+Unter jedem Cluster befindet sich so eine Box:
+BILD
+
+Hier wird angezeigt, wie viele Varianten durch die vorgenommene Einstellung entstehen würden. Bzw. wird ersichtlich, bei welchen Sets die Einstellung für einzeln vorgenommen wurde. FALSE = Parameter nicht einzeln, wobei bei Set Heizen/Kühlen einzeln variiert wird.
+
 
 
 
