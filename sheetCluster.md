@@ -38,9 +38,22 @@ BILD
 
 Hier wird angezeigt, wie viele Varianten durch die vorgenommene Einstellung entstehen würden. Bzw. wird ersichtlich, bei welchen Sets die Einstellung für einzeln vorgenommen wurde. FALSE = Parameter nicht einzeln, wobei bei Set Heizen/Kühlen einzeln variiert wird.
 
+_Erklärung zu Buttons und deren Funktionen_
 
+Folgende Funktionen und Buttons sind für alle 7 Cluster vollkommen gleich:
 
+BILD
 
+Bei Basis sind folgende Buttons integriert:
+BILD
+* Schrittgröße festlegen: Man kommt zum richtigen Feld im Excel um die Liste der Schrittgröße zu erweitern bzw. zu bearbeiten
+* Alle Cluster Berechnen: Diesen Button gibt es ebenso im Blatt Varianten, damit werden alle Cluster berechnet. Dazu später mehr.
+* Basiswerte aus Input: Überträgt die Basiswerte aus Basis in alle Cluster (Vorsicht, wenn man hier schon eine Änderung vorgenommen hat oder eine neue Basis zugeordnet hat)
+
+###ClusterHilfe
+Dieses Blatt dient nur als Übertrag des Index und für die Berechnung der Varianten. Hier muss und darf nicht geändert werden.
+
+###Varianten
 
 
 
