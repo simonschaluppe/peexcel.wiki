@@ -14,7 +14,7 @@ Folgende Tabellenblätter werden hierfür benötigt:
 ### ClusterÜbersicht
 _Erklärung zu Sets, Eingabe und Anzahl der Varianten_
 
-Im Blatt ClusterÜbersicht befindet sich links der Teil Basis. Links davon sind aufzählend aufgereiht die einzelnen Cluster 1-7 abgebildet.
+Im Blatt ClusterÜbersicht befindet sich links der Teil Basis. Rechts davon sind aufzählend aufgereiht die einzelnen Cluster 1-7 abgebildet.
 ![Clusterübersicht1](https://user-images.githubusercontent.com/66670686/120550049-a86bb680-c3f4-11eb-95a0-f9e50d6fa013.png)
 
 In folgendem Bild wird Basis und Cluster 1 und alle zugehörigen Funktionen näher erklärt:
