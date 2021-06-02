@@ -53,13 +53,31 @@ BILD
 ### ClusterHilfe
 Dieses Blatt dient nur als Übertrag des Index und für die Berechnung der Varianten. Hier muss und darf nicht geändert werden.
 
-###Varianten
+### Varianten
+In diesen Blatt werden alle möglichen Varianten bzw. Parameterzusammenstellungen gesammelt und benannt.
+BILD
 
+Der blaue Bereich ist dazu da, um die hier definierten Zeilen zu simulieren. Dazu gibt man an von welcher und bis zu welcher Zeile simuliert werden soll. Nach dem Betätigen des Buttons _Berechnen von Zeile bis Zeile_ werden die jeweiligen Varianten simuliert und die Ergebnisse rechts ab Spalte GW abgespeichert.
+BILD
 
+Der rote Bereich definiert einige Varianten, welche hier gespeichert werden können. Diese müssen jedoch händisch von den Clusterberechnungen hochkopiert werden oder eingetragen werden. Auch die Benennung findet händisch statt.
 
+Der violette Bereich definiert 20 Basisvarianten, welche selbst definiert werden können. hier findet dieselbe Vorgangsweise statt wie zuvor für den roten Bereich beschrieben.
 
+AB Zeile 45 werden Varianten aus den zuvor vorgenommenen Parametervariationen erstellt. Es kann hierzu der Button _Berechnen_ in jedem Cluster verwendet werden oder der Button _Alle Cluster Berechnen_ über den Basiswerten oder im Blatt Varianten verwendet werden, um alle Cluster auf einmal zu berechnen. Sollte ein Cluster leer sein oder keine Änderung vorgenommen worden sein, wird lediglich eine Zeile mit dem Titel "Cluster X ist leer" erstellt und zum nächsten Cluster übergegangen.
 
+BILD
 
-## Berechnung ausgewählter Varianten
+! WICHTIG ! Wenn der Button _Alle Cluster Berechnen_ aktiviert wird, werden alle vorherigen Varianten ab Zeile 45 gelöscht. Hier wird das Makro _clear_variantensheet_ aktiviert. Dies kann in VBA einfach deaktiviert werden. 
+Das Variantensheet ab Zeile 45 kann auch händisch mit dem Button _Clear_ gesäubert werden.
+
+## Vorgangsweise um eine Variante zu erstellen und danach zu berechnen:
+
+1. Parametervariationen und Schrittgröße (Step) in den jeweiligen Clustern in Blatt ClusterÜbersicht eintragen
+2. Excel Berechnen, um die Anzahl an Varianten unter jeden Cluster sehen zu können (es empfiehlt sich das automatische Berechnen auf manuell zu schalten)
+3. Wenn alles passt: Button _Berechnen_ oder Button _Alle Cluster Berechnen_
+4. In Blatt Varianten Zeile(n) auswählen, die simuliert werden sollen und auf Button _Berechnen von Zeile bis Zeile_ klicken
+5. Ergebnisse ab Spalte GW kontrollieren
+
 
 # English
