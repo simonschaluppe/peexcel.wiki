@@ -1,6 +1,14 @@
 In diesem Kapitel werden die Bedienung und Funktion des Variantentools bzw. der einzelnen Cluster zur Variantenerstellung erklärt.
 
 # Deutsch
+## Vorgangsweise um eine Variante zu erstellen und danach zu berechnen:
+
+1. Parametervariationen und Schrittgröße (Step) in den jeweiligen Clustern in Blatt ClusterÜbersicht eintragen
+2. Excel Berechnen, um die Anzahl an Varianten unter jeden Cluster sehen zu können (es empfiehlt sich das automatische Berechnen auf manuell zu schalten)
+3. Wenn alles passt: Button _Berechnen_ oder Button _Alle Cluster Berechnen_
+4. In Blatt Varianten Zeile(n) auswählen, die simuliert werden sollen und auf Button _Berechnen von Zeile bis Zeile_ klicken
+5. Ergebnisse ab Spalte GW kontrollieren
+
 ## Variantentool
 
 Folgende Tabellenblätter werden hierfür benötigt:
@@ -70,14 +78,5 @@ AB Zeile 45 werden Varianten aus den zuvor vorgenommenen Parametervariationen er
 
 ! WICHTIG ! Wenn der Button _Alle Cluster Berechnen_ aktiviert wird, werden alle vorherigen Varianten ab Zeile 45 gelöscht. Hier wird das Makro _clear_variantensheet_ aktiviert. Dies kann in VBA einfach deaktiviert werden. 
 Das Variantensheet ab Zeile 45 kann auch händisch mit dem Button _Clear_ gesäubert werden.
-
-## Vorgangsweise um eine Variante zu erstellen und danach zu berechnen:
-
-1. Parametervariationen und Schrittgröße (Step) in den jeweiligen Clustern in Blatt ClusterÜbersicht eintragen
-2. Excel Berechnen, um die Anzahl an Varianten unter jeden Cluster sehen zu können (es empfiehlt sich das automatische Berechnen auf manuell zu schalten)
-3. Wenn alles passt: Button _Berechnen_ oder Button _Alle Cluster Berechnen_
-4. In Blatt Varianten Zeile(n) auswählen, die simuliert werden sollen und auf Button _Berechnen von Zeile bis Zeile_ klicken
-5. Ergebnisse ab Spalte GW kontrollieren
-
 
 # English
