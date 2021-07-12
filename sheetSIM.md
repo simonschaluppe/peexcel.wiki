@@ -5,12 +5,7 @@ Im Blatt SIM sind ebenfalls zwischenergebnisse zu allen Werten und Zeitschritten
 
 ## Eingaben
 Das Blatt SIM verwertet die Dateneingabe aus dem Blatt **"Input"** hierbei sind lediglich die Dateneingaben welche aus dem Blatt **"Input"** verwiesen werden einzugeben-<br><br>
-Die U-Werte der Bauteile können in den Zellen M7 bis AD16 eingetragen werden. Hierbei stellen die Spalten die diversen Bauteile dar und die Zeilen die einzelnen Varianten. Die Varianten können anschließend im **"Dashboard"** umgeschalten werden. Als Orientierung können Standard-Bauteilwerte für Beispielsweise Passivhaus-Leichtbau aus dem [Bauteilkatalog](https://github.com/simonschaluppe/peexcel/wiki/sheetBauteilkatalog) kopiert werden.
-![](https://user-images.githubusercontent.com/80957185/112317019-f1dcae80-8cab-11eb-9daf-1f37c3e21cde.png)
-<br>
-Die Mobilität kann in den Zellen DF7 bis DS10 eingetragen werden wobei hier wieder die Spalten die einzelnen Werte und die Zeilen die Varianten darstellen welche im **"Dashboard"** umgeschalten werden können.
-![](https://user-images.githubusercontent.com/80957185/112317130-091b9c00-8cac-11eb-9ccf-d9a71e1b0a85.png)
-<br>
+
 Zuletzt muss in Zelle FW6 das CO2-Profil gewählt werden über welches gerechnet wird. Dieses wird im Blatt **"CO2,PE"** definiert.
 <br>
 <br><br>
