@@ -12,3 +12,8 @@ Here, the mileage, e-car shares or shares of vehicles which follow the charging 
 Thereby, the mileage plays directly into the PE demand and the CO2 balance of the individual persons. The e-car share is also coupled with the vehicles' energy demand and CO2 emissions via conversion factors and driving profiles from Austria On the Road (2013/2014) and SMART-ELECTRIC-MOBILITY (2011). <br>
 Furthermore, the share of vehicles that follow the charging curve is added to the hourly charging demand and also coupled with these driving profiles. Subsequently, the vehicles that do not follow the charging curve but charge as needed are added to obtain a common charging curve and thus evaluate the total charging demand in the simulation.
 
+## Mobility-Region
+The mobility region refers to the UAP-Study of Mair am Tinkhof et al. (2020) and can be chosen according to the Image below. The regions are according to Austrian standars and can be chosen to similar regions in differing countries.
+
+![](https://user-images.githubusercontent.com/80957185/139861188-4a957ff0-1a81-46e0-b0c7-33ae0af47a46.png)
+
