@@ -51,7 +51,7 @@ Starting from this infamous "Plusenergieexcel". It has some great merits alongsi
 * Variants: Simulations with manually entered data can be stored as variants and simulated again at a later point in time. Both input data and results are stored in the variants.
 * It is a One-Stop-Shop: you have all your neccessary input data, simulation logic, results and visualisations neatly organized in one file
 * Easily customizeable and extendable: Working with Excel is widespread and Plusenergieexcel can thus be easily adapted and expanded
-	
+![](https://user-images.githubusercontent.com/80957185/139856599-e8b5a2fc-69e4-4b6a-bc05-8ab24a3889fc.png) <br>
 **The Bad:**
 * No Input-check: There is basically no way to check for errors or validate the inputs except checking every single cell, "glancing" and "plausibility"
 	
