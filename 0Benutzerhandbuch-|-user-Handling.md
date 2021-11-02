@@ -26,4 +26,14 @@ The actual simulation runs in the **GREEN** marked sheet. It is fed with data fr
 <br><br>
 **A detailed description of the individual cells can be found in the internal documentation of the file. This documentation serves as a first insight into the PEExcel.** <br><br>
 
+## Simulation steps
+### Reference
+The reference concept refers to a district-heating / natural gas heating system which provides heat to radiators. This is implemented by deviating primary-energy factors compared to the optimized concept.
+![](https://user-images.githubusercontent.com/80957185/139857923-8fcfdec1-1aeb-443f-b579-289badd7af68.png)
+
+### Optimized
+The optimized concept refers to a heat-pump system and also includes wind-peak-shaving as well as battery storage and wind peak shaving in order to cut the peak-production and use it as "cheaper" energy alternative.
+![](https://user-images.githubusercontent.com/80957185/139858349-603023ca-2dd7-4a95-8463-5f92b23673a6.png)
+
+
 ## Have fun with the PEExcel wishes the team of the [UASTW](https://www.technikum-wien.at/en/)
