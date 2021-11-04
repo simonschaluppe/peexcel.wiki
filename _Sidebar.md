@@ -26,6 +26,7 @@
   4.4 [Speicher](https://github.com/simonschaluppe/peexcel/wiki/corrSpeicher)<br>
   4.5 [Photovoltaik](https://github.com/simonschaluppe/peexcel/wiki/corrPV)<br>
   4.6 [Wärmebilanzen](https://github.com/simonschaluppe/peexcel/wiki/corrW%C3%A4rmebilanzen)<br>
+  4.7 [PE-Bilanz](https://github.com/simonschaluppe/peexcel/wiki/corrPEBilance)<br>
 5. [Issue Erstellen | Open an Issue](https://github.com/simonschaluppe/peexcel/wiki/0Issue-Erstellen-%7C-Open-an-Issue)<br>
 6. [pyPED](https://github.com/simonschaluppe/peexcel/wiki/0pyPED)<br>
 7. [Verbesserungen | Improvements](https://github.com/simonschaluppe/peexcel/wiki/0Verbesserungen-%7C-Improvements)<br>
