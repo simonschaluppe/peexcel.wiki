@@ -22,8 +22,7 @@ Ausgehend von diesem wenig bekannten "Plusenergieexcel" hat es einige große Vor
 **Schwächen und Probleme:**
 * Keine Eingabeprüfung: Es gibt im Grunde keine Möglichkeit, die Eingaben auf Fehler zu prüfen oder zu validieren, außer dass man jede einzelne Zelle überprüft, "nachschaut" und "plausibilisiert"
 * Unhandlich: Die Datei ist über 30 MB groß. Das ist nicht verschickbar.
-* Unstabil: Die Berechnung dauert sehr lange und ist instabil. Viele Laptops kommen mit den Anforderungen, all diese Daten im Speicher zu halten, nicht zurecht und stürzen ab... und lassen den Benutzer oft auch nicht richtig speichern.
-	
+
 ## Arbeiten im PEExcel
 
 * Entwickler und neu bei GitHub? 				[Erste Schritte in GIT - Nur Entwickler | Getting started with GIT - Developer Only](https://github.com/simonschaluppe/peexcel/wiki/2.-Erste-Schritte-in-GIT---Nur-Entwickler-%7C-Getting-started-with-GIT---Developer-only)
@@ -54,17 +53,7 @@ Starting from this infamous "Plusenergieexcel". It has some great merits alongsi
 ![](https://user-images.githubusercontent.com/80957185/139856599-e8b5a2fc-69e4-4b6a-bc05-8ab24a3889fc.png) <br>
 **The Bad:**
 * No Input-check: There is basically no way to check for errors or validate the inputs except checking every single cell, "glancing" and "plausibility"
-	
-**The Ugly:**
 * Unwieldy: The file is upwards of 35 MB. That is not emailable. This gets old real fast.
-* Unstable: The calculation takes a long time and is unstable. Many Laptops cant handle the requirements to keep all that data in memory and crash… often not letting the user save properly either. Then have fun restoring your work and checking for all the changes you made previously. Which ones made it and which didnt. Do you remember all of them? 
-* Not updateable: Changing the calculation means changing the whole file. Since inputs are not readily transferrable between files, this means that you cannot check against other projects. I repeat: You cannot use older project input data with newer files.
-	
-So the main pain points here are:
-1. Unwieldy filesize, crashes.
-2. No flexible way to change calculation / simulation / algorithm
-3. No easy way to calculate and store variations
-4. Updateability
 
 ## Working in PEExcel
 
