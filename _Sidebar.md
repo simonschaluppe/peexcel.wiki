@@ -1,4 +1,4 @@
-[Home](https://github.com/simonschaluppe/peexcel/wiki)<br>
+[Old Tool Home](https://github.com/simonschaluppe/peexcel/wiki)<br>
 1. [Einführung | Introduction](https://github.com/simonschaluppe/peexcel/wiki/0Benutzerhandbuch-%7C-user-Handling) <br>
   1.1 [Input](https://github.com/simonschaluppe/peexcel/wiki/sheetInput) <br>
   1.2 [Dashboard](https://github.com/simonschaluppe/peexcel/wiki/sheetDashboard)<br>
